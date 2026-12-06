@@ -1,1 +1,17 @@
-{"name":"in-passing","private":true,"dependencies":{"react":"^19","react-dom":"^19","motion":"^12","esbuild":"^0.25"},"scripts":{"build":"esbuild app.jsx --bundle --minify --outfile=dist/main.js --external:./vision.js"}}
+{
+  "name": "in-passing",
+  "private": true,
+  "dependencies": {
+    "motion": "^12",
+    "react": "^19",
+    "react-dom": "^19"
+  },
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.3.8"
+  }
+}
