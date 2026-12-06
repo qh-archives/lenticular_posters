@@ -1,0 +1,1 @@
+{"name":"in-passing","private":true,"dependencies":{"react":"^19","react-dom":"^19","motion":"^12","esbuild":"^0.25"},"scripts":{"build":"esbuild app.jsx --bundle --minify --outfile=dist/main.js --external:./vision.js"}}
